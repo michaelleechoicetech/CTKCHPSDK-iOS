@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "CTKCHPSDK",
-            url: "https://github.com/michaelleechoicetech/CTKCHPSDK-iOS/releases/download/v1.0.57/CTKCHPSDK.xcframework.zip",
-            checksum: "5b9ce1c73cf0534309438064800fa6ecea731c847bad2c083ebbf21e509ac08c"
+            url: "https://github.com/michaelleechoicetech/CTKCHPSDK-iOS/releases/download/v1.0.58/CTKCHPSDK.xcframework.zip",
+            checksum: "3b226592b376c1bc89ee4bf2b6d802e83af3f6842b22b0913a3282226e87715c"
         )
     ]
 )
